@@ -51,7 +51,7 @@
 <body>
 <header>
   <h1>Spelling Pops privacy policy</h1>
-  <p>Effective 3 November 2026. Applies to the Spelling Pops Android app, package <code>com.ram4langgame.spellingpops</code>, published by ram4LangGame.</p>
+  <p>Effective 23 November 2026. Applies to the Spelling Pops Android app, package <code>com.ram4langgame.spellingpops</code>, published by ram4LangGame.</p>
 </header>
 <main>
 
@@ -59,7 +59,7 @@
   <ul>
     <li>Spelling Pops has <strong>no accounts</strong>. You never sign in, and we never ask for your name, email address or phone number.</li>
     <li>The game <strong>works offline</strong>. Your progress, scores, word lists and settings stay on your phone, and we have no servers of our own.</li>
-    <li>The only things that send data anywhere are Google services built into the app: <strong>Google AdMob</strong> (short rewarded videos for free players), <strong>Google Play Billing</strong> (the one-time Pro purchase), <strong>Google Play in-app review</strong> (the rating dialog) and, in builds that include it, <strong>Firebase Analytics and Crashlytics</strong> (a few usage events and crash reports).</li>
+    <li>The only things that send data anywhere are Google services built into the app: <strong>Google AdMob</strong> (short rewarded videos, since version 5.6 an occasional ad between rounds and, since version 5.7, a banner under the menu and results screens; for free players only), <strong>Google Play Billing</strong> (the one-time Pro purchase), <strong>Google Play in-app review</strong> (the rating dialog), <strong>Google Play in-app updates</strong> (since version 5.6, Play's own prompt when a newer version of the app exists; the check and the download go through the Play Store app) and, in builds that include it, <strong>Firebase Analytics and Crashlytics</strong> (a few usage events and crash reports).</li>
     <li>We do not sell data and we do not show anything from other players.</li>
   </ul>
 </div>
@@ -77,16 +77,16 @@
 </ul>
 <p>The app never uploads any of this. <em>Back up scores &amp; progress</em>, <em>Save word bank</em> and <em>Save my game file</em> write a file only to the place you choose (Downloads, or an app you pick in the share sheet). Android's own backup may copy the app's data to your Google account as part of your device backup, under Google's terms, if you have device backup turned on. Uninstalling the app or clearing its storage deletes everything the app holds.</p>
 
-<h2 id="admob">Google AdMob rewarded videos (free players only)</h2>
-<p>If you have not bought Pro, the game may offer two short videos: <em>Watch to get a heart back</em> when you run out of hearts in a timed mode (once per round) and <em>Watch to reveal a hint</em> (at most twice per level). A video plays only after you tap the offer, nothing is offered when no video is loaded (for example offline), and no part of the game needs a video. There are no banner ads and no pop-up ads.</p>
-<p>To show and measure those videos, Google AdMob collects:</p>
+<h2 id="admob">Google AdMob ads (free players only)</h2>
+<p>If you have not bought Pro, the game may offer short videos: <em>Watch to get a heart back</em> when you run out of hearts in a timed mode (once per round), <em>Watch to reveal a hint</em> (at most twice per level), a video for one more Revise round in a day, since version 5.6 <em>Watch a video to save your streak</em> (once, at the next launch after a daily streak of three days or more has ended) and, since version 5.7, a video that opens one locked exam-pack level for the rest of the day (one level a day) or adds one more mock test paper in a week (one a week). A video plays only after you tap the offer, nothing is offered when no video is loaded (for example offline), and no part of the game needs a video. Since version 5.6 a free player may also see a full-screen ad between rounds: only as you leave the results screen of a finished round, never during a round, never when the app opens or closes, not before you have finished three rounds, at most one every two rounds, never within three minutes of another ad and at most eight a day, and never after the placement test, a mock test or a daily or weekly challenge. Since version 5.7 a free player who has finished at least one round also sees one banner ad at the bottom of the menu and results screens: never on the play screen, never over a dialog or the first-launch screens, and with an empty strip between it and the game's buttons. Spelling Pops Pro removes every ad.</p>
+<p>To show and measure these ads, Google AdMob collects:</p>
 <ul>
   <li>your device's <strong>advertising ID</strong> (resettable or deletable in Android Settings → Google → Ads),</li>
   <li>your <strong>approximate location</strong>, derived by Google from your internet address (the app never reads the device's location),</li>
   <li><strong>device and app information</strong>: phone model, Android version, app version, language,</li>
-  <li><strong>ad interaction data</strong>: which videos were shown and whether you watched to the end.</li>
+  <li><strong>ad interaction data</strong>: which ads were shown, whether you watched a video to the end and whether you tapped an ad.</li>
 </ul>
-<p>Where the law requires it (for example the EEA, the UK and Switzerland), the app shows Google's consent form before any ad is requested, and <em>Settings → Ad privacy options</em> lets you change your answer later. Google's use of this data is described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Once Pro is bought the app stops loading the advertising SDK and requests no more videos, so this collection stops; the next launch starts without it.</p>
+<p>Where the law requires it (for example the EEA, the UK and Switzerland), the app shows Google's consent form before any ad is requested, and <em>Settings → Ad privacy options</em> lets you change your answer later. Google's use of this data is described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Once Pro is bought the app stops loading the advertising SDK and requests no more ads of any kind, so this collection stops; the next launch starts without it.</p>
 
 <h2 id="billing">Google Play Billing (the Pro purchase)</h2>
 <p>Spelling Pops Pro is a single one-time purchase made through Google Play. Google handles the payment and keeps the purchase record. The app receives only the purchase state (purchased, pending, cancelled or none) and a purchase token that it uses to confirm the purchase with Google. We never see your name, email address, card number or billing address. <em>Restore purchases</em>, and every return to the app, asks Google Play whether your account owns Pro so it can be unlocked again after a reinstall. Google's handling of purchases is described in the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
@@ -97,7 +97,7 @@
 <!-- Remove this section if the release build was made without google-services.json (the release workflow log says which). -->
 <section id="firebase">
 <h2>Firebase Analytics and Crashlytics</h2>
-<p>To learn which parts of the game are used and where it crashes, the app sends these events to Firebase Analytics: <code>level_start</code> and <code>level_complete</code> (level number, stars and question type), <code>mock_complete</code> (source, marks and maximum marks), <code>paywall_view</code> (where the Pro screen was opened from), <code>purchase_success</code> (the product id), <code>ad_reward</code> (which video kind), <code>review_prompt</code> (why the rating dialog was requested and how many times it has been asked), <code>challenge_complete</code> (the daily challenge score and streak), <code>language_request</code> (which screen the language link was tapped on) and, since version 5.3, <code>rate_app</code>, <code>share_app</code> and <code>feedback_open</code> (a tap on Rate, Share or Send feedback in Settings, with no details) and, since version 5.4, <code>track_select</code> and <code>spelling_select</code> (which content track, India or international, and which spelling, British or American, you chose). The events carry no words, no scores from the leaderboard, no nickname and nothing you typed. Firebase Analytics also records its own standard events: first open, session start, screen views, engagement time, app updates and, because the Pro purchase goes through Google Play, the purchase itself with its product id, price and currency.</p>
+<p>To learn which parts of the game are used and where it crashes, the app sends these events to Firebase Analytics: <code>level_start</code> and <code>level_complete</code> (level number, stars and question type), <code>mock_complete</code> (source, marks and maximum marks), <code>paywall_view</code> (where the Pro screen was opened from), <code>purchase_success</code> (the product id), <code>ad_reward</code> (which video kind), <code>review_prompt</code> (why the rating dialog was requested and how many times it has been asked), <code>challenge_complete</code> (the daily challenge score and streak), <code>language_request</code> (which screen the language link was tapped on) and, since version 5.3, <code>rate_app</code>, <code>share_app</code> and <code>feedback_open</code> (a tap on Rate, Share or Send feedback in Settings, with no details) and, since version 5.4, <code>track_select</code> (which content track, India or international, you chose and, since version 5.5, which exam: government exams in English or Hindi, IELTS or TOEFL; the <code>spelling_select</code> event of version 5.4 is no longer sent) and, since version 5.5, the steps of the rewarded-video path: <code>ad_consent</code> (whether the consent check succeeded), <code>ad_load</code> (whether an ad loaded and the error code when it did not), <code>ad_offer</code> and <code>ad_offer_tap</code> (a video offer shown or tapped: hint, heart, an extra Revise round, a saved streak or, since version 5.7, a locked exam-pack level or an extra mock paper) and <code>ad_show</code> (a video or a break ad shown) and, since version 5.6, <code>ad_interstitial</code> (which button led to a break ad between rounds: next, retry or home). The events carry no words, no scores from the leaderboard, no nickname and nothing you typed. Firebase Analytics also records its own standard events: first open, session start, screen views, engagement time, app updates and, because the Pro purchase goes through Google Play, the purchase itself with its product id, price and currency.</p>
 <p>Firebase adds its own technical details to each event: an app-instance ID that Firebase creates for your installation, the advertising ID where allowed, phone model, Android version, app version, language and the country derived from your internet address. Firebase Crashlytics sends a report when the app crashes: the stack trace, phone model, Android version, free memory and whether the phone is rooted. Google keeps event data for two months and crash data for ninety days. Details are in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 </section>
 
@@ -115,8 +115,8 @@
 
 <h2 id="choices">Your choices</h2>
 <ul>
-  <li><strong>Play free without watching a video.</strong> Every offer has a "No thanks" option and nothing in the game requires one.</li>
-  <li><strong>Remove the videos</strong> by buying Pro.</li>
+  <li><strong>Play free without watching a video.</strong> Every video offer can be declined and nothing in the game requires one.</li>
+  <li><strong>Remove every ad</strong> by buying Pro.</li>
   <li><strong>Change ad consent</strong> in Settings → Ad privacy options (where consent applies), or reset or delete your advertising ID in Android Settings → Google → Ads.</li>
   <li><strong>Turn the reminder off</strong> in Settings, or deny the notification permission.</li>
   <li><strong>Delete your data</strong> by clearing the app's storage or uninstalling the app. Data already held by Google is governed by the Google policies linked in this page.</li>
@@ -148,7 +148,7 @@
 
 </main>
 <footer>
-  <p>Spelling Pops · ram4LangGame · effective 3 November 2026</p>
+  <p>Spelling Pops · ram4LangGame · effective 23 November 2026</p>
 </footer>
 </body>
 </html>
